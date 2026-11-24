@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { SITE } from "./config/site";
+import WhatsAppButton from "./components/whatsapp/whatsappButton";
 
 // schema.org LocalBusiness. Only facts we can stand behind: no opening
 // hours, ratings or street address until they are confirmed.
@@ -85,6 +86,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION) }}
         />
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   );
