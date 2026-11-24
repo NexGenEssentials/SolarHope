@@ -1,7 +1,7 @@
 import React from "react";
 import { BsArrowRight } from "react-icons/bs";
+import LoopVideo from "../media/loopVideo";
 // Right-sized copies of the project photos (see /images/thumbs).
-const technicianOnArray = { src: "/images/thumbs/about-technician-on-array.jpg" };
 const teamInstalling = { src: "/images/thumbs/about-team-installing.jpg" };
 const finishedArray = { src: "/images/thumbs/about-finished-array.jpg" };
 
@@ -59,12 +59,17 @@ const ImpactSection = ({ id }: { id?: string }) => {
                 className="w-56 h-72 object-cover rounded-lg shadow-2xl shadow-gray-500"
               />
             </div>
-            <div className="flex w-full h-full">
-              <img
-                src={technicianOnArray.src}
-                alt="SolarHope technician walking across a newly installed rooftop solar array"
-                className="w-full h-full shadow-lg shadow-gray-500 object-cover rounded-lg"
+            {/* Our real showroom in Kigali: a short silent loop */}
+            <div className="relative flex w-full h-full">
+              <LoopVideo
+                src="/videos/showroom-walkthrough.mp4"
+                poster="/videos/showroom-walkthrough-poster.jpg"
+                label="A walk through the SolarHope office and showroom in Kigali"
+                className="w-full h-full min-h-[420px] shadow-lg shadow-gray-500 object-cover rounded-lg"
               />
+              <span className="absolute left-3 bottom-3 rounded-full bg-dark-blue/85 text-white text-xs font-semibold px-3 py-1.5">
+                Our showroom, Kigali
+              </span>
             </div>
           </div>
         </div>
