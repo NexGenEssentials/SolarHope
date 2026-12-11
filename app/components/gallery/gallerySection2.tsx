@@ -3,15 +3,11 @@ import LoopVideo from "../media/loopVideo";
 const crewFitting = { src: "/images/gallery/roof-crew-fitting-panels.jpg" };
 const crewCloseUp = { src: "/images/gallery/roof-crew-close-up.jpg" };
 const crewMidInstall = { src: "/images/gallery/roof-crew-mid-install.jpg" };
-const crewValley = { src: "/images/gallery/roof-crew-valley-view.jpg" };
-const finishedRows = { src: "/images/gallery/roof-finished-rows.jpg" };
 const withFinishedInstall = { src: "/images/gallery/technician-with-finished-install.jpg" };
 const wallInstall = { src: "/images/gallery/wall-install-inverter-battery.jpg" };
 const crewWide = { src: "/images/gallery/roof-crew-wide.jpg" };
 const wiringInverter = { src: "/images/gallery/technician-wiring-inverter.jpg" };
-const urbanRoof = { src: "/images/gallery/roof-urban-panels.jpg" };
 const finishedArray = { src: "/images/gallery/roof-finished-array.jpg" };
-const techCrouching = { src: "/images/gallery/roof-technician-crouching.jpg" };
 const teamBattery = { src: "/images/gallery/team-fitting-battery.jpg" };
 const siteBuilding = { src: "/images/gallery/site-building-sky.jpg" };
 const roofDusk = { src: "/images/gallery/roof-covered-dusk.jpg" };
@@ -33,7 +29,6 @@ type Item =
 
 const items: Item[] = [
   { kind: "image", src: roofDusk.src, alt: "A large rooftop covered edge to edge with SolarHope solar panels at dusk" },
-  { kind: "image", src: techCrouching.src, alt: "Smiling SolarHope technician on a newly finished solar roof" },
   { kind: "image", src: teamPowerRoom.src, alt: "SolarHope technician checking a finished power room of inverters and batteries" },
   { kind: "image", src: crewFitting.src, alt: "SolarHope technicians fitting solar panels on a family home in Nyagatare, with hills behind" },
   {
@@ -46,7 +41,6 @@ const items: Item[] = [
   { kind: "image", src: withFinishedInstall.src, alt: "SolarHope technician beside a finished inverter and battery installation" },
   { kind: "image", src: crewWide.src, alt: "SolarHope crew laying out solar panels on a roof in Nyagatare" },
   { kind: "image", src: teamInstallingRoom.src, alt: "Two SolarHope technicians installing an inverter and batteries in a power room" },
-  { kind: "image", src: urbanRoof.src, alt: "Solar panels installed on a steep city rooftop" },
   { kind: "image", src: wiringInverter.src, alt: "SolarHope technician wiring a hybrid inverter above its battery" },
   {
     kind: "video",
@@ -58,14 +52,12 @@ const items: Item[] = [
   { kind: "image", src: inverterClose.src, alt: "A hybrid inverter and changeover switch box installed and labelled by SolarHope" },
   { kind: "image", src: crewCloseUp.src, alt: "SolarHope crew securing a row of solar panels on a roof" },
   { kind: "image", src: batteryRack.src, alt: "A neatly wired rack of five lithium battery modules installed by SolarHope" },
-  { kind: "image", src: crewValley.src, alt: "SolarHope crew on a rooftop installation in Nyagatare overlooking the valley" },
   { kind: "image", src: wallInstall.src, alt: "A wall-mounted hybrid inverter above its lithium battery, installed by SolarHope" },
   { kind: "image", src: teamBattery.src, alt: "Two SolarHope technicians fitting a lithium battery" },
   { kind: "image", src: crewMidInstall.src, alt: "SolarHope technicians fixing panels into place during an installation" },
   { kind: "image", src: powerRoomComplete.src, alt: "A finished SolarHope power room: two hybrid inverters, a switch box and four lithium batteries" },
   { kind: "image", src: finishedArray.src, alt: "A finished SolarHope rooftop solar array" },
   { kind: "image", src: teamCheckingBatteries.src, alt: "Two SolarHope technicians checking a wall of lithium batteries" },
-  { kind: "image", src: finishedRows.src, alt: "Rows of newly installed solar panels on a corrugated roof in Nyagatare" },
 ];
 
 const MarqueeSlider = () => {
