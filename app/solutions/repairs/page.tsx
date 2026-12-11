@@ -113,7 +113,7 @@ export default function RepairsPage() {
                 Once the real cause is found, they can usually be put right.
               </p>
             </div>
-            <div className="md:w-1/2 flex justify-center">
+            <div className="w-full md:w-1/2 flex justify-center">
               <div className="relative overflow-hidden w-full max-w-md h-[380px] rounded-lg shadow-lg shadow-gray-500">
                 <ParallaxImage src={inspecting.src} alt="SolarHope technician checking a hybrid inverter and its switch box" speed={0.2} />
               </div>

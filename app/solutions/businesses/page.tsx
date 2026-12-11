@@ -8,7 +8,7 @@ import BrandMarquee from "../../components/brands/brandMarquee";
 import SolarScene from "../../components/scene/solarScene";
 import { CAFE_SCENE } from "../../components/scene/scenes";
 import { LOWEST_PRICE_RWF, rwf } from "../../config/packages";
-import teamInstalling from "@/public/images/projects/team-installing-inverter.jpg";
+import teamInstalling from "@/public/images/projects/team-at-power-room.jpg";
 import withFinishedInstall from "@/public/images/projects/technician-fitting-battery.jpg";
 
 export const metadata: Metadata = {
@@ -111,9 +111,15 @@ export default function BusinessesPage() {
                 three, quietly, every day.
               </p>
             </div>
-            <div className="md:w-1/2 flex justify-center">
+            <div className="w-full md:w-1/2 flex justify-center">
               <div className="relative overflow-hidden w-full max-w-md h-[380px] rounded-lg shadow-lg shadow-gray-500">
-                <ParallaxImage src={teamInstalling.src} alt="Three SolarHope technicians installing a hybrid inverter and battery" speed={0.2} />
+                {/* No parallax here: the zoom would cut off the technician on the right. */}
+                <img
+                  src={teamInstalling.src}
+                  alt="Two SolarHope technicians checking a finished power room of inverters and batteries"
+                  loading="lazy"
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>
