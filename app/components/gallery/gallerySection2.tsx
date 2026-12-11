@@ -20,6 +20,7 @@ const powerRoomComplete = { src: "/images/gallery/power-room-complete.jpg" };
 const batteryRack = { src: "/images/gallery/battery-rack-wiring.jpg" };
 const roofBlueSky = { src: "/images/gallery/site-roof-blue-sky.jpg" };
 const teamCheckingBatteries = { src: "/images/gallery/team-checking-batteries.jpg" };
+const inverterClose = { src: "/images/gallery/inverter-switchbox-close.jpg" };
 const teamPowerRoom = { src: "/images/gallery/team-power-room.jpg" };
 
 // SolarHope's own installation photos and silent clips in one sliding row.
@@ -54,6 +55,7 @@ const items: Item[] = [
     alt: "SolarHope technician working at the top of a rooftop solar array",
   },
   { kind: "image", src: siteBuilding.src, alt: "A recent SolarHope site: panels across the roof of a single-storey building" },
+  { kind: "image", src: inverterClose.src, alt: "A hybrid inverter and changeover switch box installed and labelled by SolarHope" },
   { kind: "image", src: crewCloseUp.src, alt: "SolarHope crew securing a row of solar panels on a roof" },
   { kind: "image", src: batteryRack.src, alt: "A neatly wired rack of five lithium battery modules installed by SolarHope" },
   { kind: "image", src: crewValley.src, alt: "SolarHope crew on a rooftop installation in Nyagatare overlooking the valley" },
