@@ -9,7 +9,7 @@ import SolarScene from "../../components/scene/solarScene";
 import { CAFE_SCENE } from "../../components/scene/scenes";
 import { LOWEST_PRICE_RWF, rwf } from "../../config/packages";
 import teamInstalling from "@/public/images/projects/team-installing-inverter.jpg";
-import withFinishedInstall from "@/public/images/projects/technician-with-finished-install.jpg";
+import withFinishedInstall from "@/public/images/projects/technician-fitting-battery.jpg";
 
 export const metadata: Metadata = {
   title: "Solar for businesses in Rwanda | SolarHope Africa",
@@ -182,7 +182,7 @@ export default function BusinessesPage() {
           </div>
           <div className="flex justify-center">
             <div className="relative overflow-hidden w-full max-w-md h-[460px] rounded-lg shadow-lg shadow-gray-500">
-              <ParallaxImage src={withFinishedInstall.src} alt="SolarHope technician beside a finished inverter and battery installation" speed={0.2} />
+              <ParallaxImage src={withFinishedInstall.src} alt="SolarHope technician fitting a lithium battery beside the inverter wall" speed={0.2} />
             </div>
           </div>
         </div>

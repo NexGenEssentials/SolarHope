@@ -4,7 +4,7 @@ import ParallaxImage from "../../components/media/parallaxImage";
 import BrandLines from "../../components/brand/brandLines";
 import QuoteSection from "../../components/quote/quoteSection";
 import { SITE } from "../../config/site";
-import inspecting from "@/public/images/projects/technician-inspecting-inverter.jpg";
+import inspecting from "@/public/images/projects/repairs-technician-at-inverter.jpg";
 import wiringInverter from "@/public/images/projects/technician-wiring-inverter.jpg";
 
 const TITLE = "Solar repairs and upgrades in Rwanda | SolarHope Africa";
@@ -115,7 +115,7 @@ export default function RepairsPage() {
             </div>
             <div className="md:w-1/2 flex justify-center">
               <div className="relative overflow-hidden w-full max-w-md h-[380px] rounded-lg shadow-lg shadow-gray-500">
-                <ParallaxImage src={inspecting.src} alt="SolarHope technician inspecting an inverter installation" speed={0.2} />
+                <ParallaxImage src={inspecting.src} alt="SolarHope technician checking a hybrid inverter and its switch box" speed={0.2} />
               </div>
             </div>
           </div>

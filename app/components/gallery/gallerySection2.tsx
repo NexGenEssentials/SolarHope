@@ -11,6 +11,11 @@ const crewWide = { src: "/images/gallery/roof-crew-wide.jpg" };
 const wiringInverter = { src: "/images/gallery/technician-wiring-inverter.jpg" };
 const urbanRoof = { src: "/images/gallery/roof-urban-panels.jpg" };
 const finishedArray = { src: "/images/gallery/roof-finished-array.jpg" };
+const techCrouching = { src: "/images/gallery/roof-technician-crouching.jpg" };
+const techResting = { src: "/images/gallery/roof-technician-resting.jpg" };
+const teamBattery = { src: "/images/gallery/team-fitting-battery.jpg" };
+const siteBuilding = { src: "/images/gallery/site-building-sky.jpg" };
+const teamPowerRoom = { src: "/images/gallery/team-power-room.jpg" };
 
 // SolarHope's own installation photos and silent clips in one sliding row.
 // Photos are tile-sized copies (800x600) in /images/gallery for fast loading.
@@ -21,6 +26,8 @@ type Item =
   | { kind: "video"; src: string; poster: string; alt: string };
 
 const items: Item[] = [
+  { kind: "image", src: techCrouching.src, alt: "Smiling SolarHope technician on a newly finished solar roof" },
+  { kind: "image", src: teamPowerRoom.src, alt: "SolarHope technician checking a finished power room of inverters and batteries" },
   { kind: "image", src: crewFitting.src, alt: "SolarHope technicians fitting solar panels on a family home in Nyagatare, with hills behind" },
   {
     kind: "video",
@@ -38,11 +45,14 @@ const items: Item[] = [
     poster: "/videos/roof-panels-poster.jpg",
     alt: "SolarHope technician working at the top of a rooftop solar array",
   },
+  { kind: "image", src: siteBuilding.src, alt: "A recent SolarHope site: panels across the roof of a single-storey building" },
   { kind: "image", src: crewCloseUp.src, alt: "SolarHope crew securing a row of solar panels on a roof" },
   { kind: "image", src: crewValley.src, alt: "SolarHope crew on a rooftop installation in Nyagatare overlooking the valley" },
   { kind: "image", src: wallInstall.src, alt: "A wall-mounted hybrid inverter above its lithium battery, installed by SolarHope" },
+  { kind: "image", src: teamBattery.src, alt: "Two SolarHope technicians fitting a lithium battery" },
   { kind: "image", src: crewMidInstall.src, alt: "SolarHope technicians fixing panels into place during an installation" },
   { kind: "image", src: finishedArray.src, alt: "A finished SolarHope rooftop solar array" },
+  { kind: "image", src: techResting.src, alt: "SolarHope technician at the edge of a finished solar roof" },
   { kind: "image", src: finishedRows.src, alt: "Rows of newly installed solar panels on a corrugated roof in Nyagatare" },
 ];
 

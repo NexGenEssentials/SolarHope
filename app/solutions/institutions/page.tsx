@@ -5,7 +5,7 @@ import QuoteSection from "../../components/quote/quoteSection";
 import BrandMarquee from "../../components/brands/brandMarquee";
 import { SITE } from "../../config/site";
 import schoolCompound from "@/public/images/projects/school-compound.jpg";
-import batteryBank from "@/public/images/projects/install-battery-bank.jpg";
+import batteryBank from "@/public/images/projects/power-room-finished.jpg";
 
 const TITLE = "Solar for schools and health facilities in Rwanda | SolarHope Africa";
 const DESCRIPTION =
@@ -178,7 +178,7 @@ export default function InstitutionsPage() {
           <div className="flex justify-center">
             <img
               src={batteryBank.src}
-              alt="A SolarHope installation: hybrid inverter, battery combiner box and two lithium batteries"
+              alt="A finished SolarHope power room: two hybrid inverters, a switch box and a row of lithium batteries"
               className="w-full max-w-sm h-auto rounded-lg shadow-lg shadow-gray-500"
             />
           </div>

@@ -52,6 +52,8 @@ const IN_USE = [
   { src: "/images/brand/id-badge.jpg", alt: "SolarHope staff ID badge on a gold lanyard", caption: "ID badge: your name here. Literally." },
   { src: "/images/brand/brand-photo.jpg", alt: "SolarHope brand image: a technician in front of solar panels with the gold S", caption: "Campaign image: the S, larger than life." },
   { src: "/images/brand/bottles.jpg", alt: "White and black SolarHope water bottles", caption: "Bottles: hydration, not solar-powered (yet)." },
+  { src: "/images/brand/in-the-wild-arms-out.jpg", alt: "SolarHope technician on a solar roof with arms wide open", caption: "The vest in the wild: job done, roof claimed." },
+  { src: "/images/brand/in-the-wild-mono.jpg", alt: "Black-and-white photo of a SolarHope technician resting on a solar roof", caption: "Hard hat, real life: style survives the roof." },
   { src: "/images/brand/tote-bag.jpg", alt: "Navy SolarHope tote bag with green straps", caption: "Tote bag: carries groceries, not a charge." },
 ];
 

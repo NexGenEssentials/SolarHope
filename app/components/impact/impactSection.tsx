@@ -2,7 +2,7 @@ import React from "react";
 import { BsArrowRight } from "react-icons/bs";
 import LoopVideo from "../media/loopVideo";
 // Right-sized copies of the project photos (see /images/thumbs).
-const teamInstalling = { src: "/images/thumbs/about-team-installing.jpg" };
+const teamInstalling = { src: "/images/thumbs/about-technician-smiling.jpg" };
 const finishedArray = { src: "/images/thumbs/about-finished-array.jpg" };
 
 const ImpactSection = ({ id }: { id?: string }) => {
@@ -50,7 +50,7 @@ const ImpactSection = ({ id }: { id?: string }) => {
             <div className="flex flex-col items-center  gap-8 w-full h-full">
               <img
                 src={teamInstalling.src}
-                alt="Three SolarHope technicians installing a hybrid inverter and battery"
+                alt="A smiling SolarHope technician on a finished solar roof"
                 className="w-56 h-60 object-cover rounded-lg "
               />
               <img

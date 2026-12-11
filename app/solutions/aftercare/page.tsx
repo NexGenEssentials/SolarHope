@@ -3,7 +3,7 @@ import Link from "next/link";
 import HomeTemplates from "../../components/templates/homeTemplates";
 import BrandLines from "../../components/brand/brandLines";
 import { SITE } from "../../config/site";
-import inverterSingle from "@/public/images/projects/install-inverter-battery-single.jpg";
+import inverterSingle from "@/public/images/projects/technician-opening-inverter.jpg";
 import dashboard from "@/public/images/projects/monitoring-dashboard.jpg";
 
 const TITLE = "Aftercare and warranty | SolarHope Africa";
@@ -212,7 +212,7 @@ export default function AftercarePage() {
           <div className="flex justify-center">
             <img
               src={inverterSingle.src}
-              alt="A hybrid inverter above its lithium battery, installed by SolarHope"
+              alt="SolarHope technician opening up a hybrid inverter to check the wiring"
               loading="lazy"
               className="w-full max-w-sm h-auto rounded-lg shadow-lg shadow-gray-500"
             />
