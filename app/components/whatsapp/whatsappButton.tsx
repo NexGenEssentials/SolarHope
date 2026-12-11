@@ -134,11 +134,11 @@ export default function WhatsAppButton() {
                 }
               }}
               placeholder={suggestion}
-              className="w-full resize-none rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-800 placeholder:text-gray-400 focus:outline-none focus:border-yellow"
+              className="w-full resize-none rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-800 placeholder:text-gray-400 focus:outline-none focus:border-green"
             />
             <button
               type="submit"
-              className="w-full flex items-center justify-center gap-2 rounded-md bg-yellow text-dark-blue font-bold text-sm py-2.5 hover:brightness-95"
+              className="w-full flex items-center justify-center gap-2 rounded-md bg-green text-dark-blue font-bold text-sm py-2.5 hover:brightness-95"
             >
               <WhatsAppIcon className="w-4 h-4" />
               Send on WhatsApp
@@ -161,7 +161,7 @@ export default function WhatsAppButton() {
         title="Chat with us on WhatsApp"
         tabIndex={visible ? 0 : -1}
         aria-hidden={!visible}
-        className={`flex items-center justify-center w-14 h-14 rounded-full bg-yellow text-dark-blue shadow-md shadow-gray-500/40 transition-all duration-500 hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-blue motion-reduce:transition-none ${
+        className={`flex items-center justify-center w-14 h-14 rounded-full bg-green text-dark-blue shadow-md shadow-gray-500/40 transition-all duration-500 hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-blue motion-reduce:transition-none ${
           visible ? "pointer-events-auto opacity-100 translate-y-0" : "opacity-0 translate-y-3 pointer-events-none"
         }`}
       >

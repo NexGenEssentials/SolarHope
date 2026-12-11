@@ -163,7 +163,7 @@ in `app/globals.css`:
 ```
 --navy:  #091928   /* headings, dark sections, panel graphics */
 --gold:  #EA9D13   /* accent, prices, CTA bars, section labels */
---green: #71AA1F   /* "Hope" in the logo; badges, pills */
+--green: #71AA1F   /* "Hope" in the logo; badges, pills; WhatsApp button (decided 11 Dec 2026) */
 --cream: #FFF5E6   /* light backgrounds (not used on the site yet) */
 ```
 

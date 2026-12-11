@@ -5,6 +5,7 @@
   --color-foreground: var(--foreground);
   --color-dark-blue: #091928; /* brand navy (brand presentation, Nov 2026) */
   --color-yellow: #EA9D13; /* brand gold */
+  --color-green: #71AA1F; /* brand green ("Hope"); WhatsApp actions */
 }
 
 body {
