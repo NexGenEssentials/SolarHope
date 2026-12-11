@@ -15,6 +15,7 @@ const techCrouching = { src: "/images/gallery/roof-technician-crouching.jpg" };
 const techResting = { src: "/images/gallery/roof-technician-resting.jpg" };
 const teamBattery = { src: "/images/gallery/team-fitting-battery.jpg" };
 const siteBuilding = { src: "/images/gallery/site-building-sky.jpg" };
+const roofDusk = { src: "/images/gallery/roof-covered-dusk.jpg" };
 const teamPowerRoom = { src: "/images/gallery/team-power-room.jpg" };
 
 // SolarHope's own installation photos and silent clips in one sliding row.
@@ -26,6 +27,7 @@ type Item =
   | { kind: "video"; src: string; poster: string; alt: string };
 
 const items: Item[] = [
+  { kind: "image", src: roofDusk.src, alt: "A large rooftop covered edge to edge with SolarHope solar panels at dusk" },
   { kind: "image", src: techCrouching.src, alt: "Smiling SolarHope technician on a newly finished solar roof" },
   { kind: "image", src: teamPowerRoom.src, alt: "SolarHope technician checking a finished power room of inverters and batteries" },
   { kind: "image", src: crewFitting.src, alt: "SolarHope technicians fitting solar panels on a family home in Nyagatare, with hills behind" },

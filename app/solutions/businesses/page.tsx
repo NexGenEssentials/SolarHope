@@ -10,6 +10,7 @@ import { CAFE_SCENE } from "../../components/scene/scenes";
 import { LOWEST_PRICE_RWF, rwf } from "../../config/packages";
 import teamInstalling from "@/public/images/projects/team-installing-inverter.jpg";
 import withFinishedInstall from "@/public/images/projects/technician-fitting-battery.jpg";
+import roofCovered from "@/public/images/projects/roof-covered-dusk.jpg";
 
 export const metadata: Metadata = {
   title: "Solar for businesses in Rwanda | SolarHope Africa",
@@ -156,6 +157,23 @@ export default function BusinessesPage() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* A large roof covered in panels: shown whole, no crop or zoom */}
+      <section className="bg-white pt-16 sm:pt-20">
+        <figure className={`${container} space-y-3`}>
+          <img
+            src={roofCovered.src}
+            alt="A large SolarHope rooftop covered edge to edge with solar panels at dusk"
+            loading="lazy"
+            width={roofCovered.width}
+            height={roofCovered.height}
+            className="w-full max-w-5xl mx-auto h-auto rounded-lg shadow-lg shadow-gray-500"
+          />
+          <figcaption className="max-w-5xl mx-auto text-sm text-gray-500">
+            A roof put to work, edge to edge.
+          </figcaption>
+        </figure>
       </section>
 
       {/* What you get */}
