@@ -62,7 +62,7 @@ const items: Item[] = [
   { kind: "image", src: crewMidInstall.src, alt: "SolarHope technicians fixing panels into place during an installation" },
   { kind: "image", src: powerRoomComplete.src, alt: "A finished SolarHope power room: two hybrid inverters, a switch box and four lithium batteries" },
   { kind: "image", src: finishedArray.src, alt: "A finished SolarHope rooftop solar array" },
-  { kind: "image", src: teamCheckingBatteries.src, alt: "Two SolarHope technicians checking a wall of lithium batteries before switch-on" },
+  { kind: "image", src: teamCheckingBatteries.src, alt: "Two SolarHope technicians checking a wall of lithium batteries" },
   { kind: "image", src: finishedRows.src, alt: "Rows of newly installed solar panels on a corrugated roof in Nyagatare" },
 ];
 
