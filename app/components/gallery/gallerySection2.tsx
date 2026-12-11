@@ -12,7 +12,6 @@ const wiringInverter = { src: "/images/gallery/technician-wiring-inverter.jpg" }
 const urbanRoof = { src: "/images/gallery/roof-urban-panels.jpg" };
 const finishedArray = { src: "/images/gallery/roof-finished-array.jpg" };
 const techCrouching = { src: "/images/gallery/roof-technician-crouching.jpg" };
-const techResting = { src: "/images/gallery/roof-technician-resting.jpg" };
 const teamBattery = { src: "/images/gallery/team-fitting-battery.jpg" };
 const siteBuilding = { src: "/images/gallery/site-building-sky.jpg" };
 const roofDusk = { src: "/images/gallery/roof-covered-dusk.jpg" };
@@ -58,7 +57,6 @@ const items: Item[] = [
   { kind: "image", src: crewMidInstall.src, alt: "SolarHope technicians fixing panels into place during an installation" },
   { kind: "image", src: powerRoomComplete.src, alt: "A finished SolarHope power room: two hybrid inverters, a switch box and four lithium batteries" },
   { kind: "image", src: finishedArray.src, alt: "A finished SolarHope rooftop solar array" },
-  { kind: "image", src: techResting.src, alt: "SolarHope technician at the edge of a finished solar roof" },
   { kind: "image", src: finishedRows.src, alt: "Rows of newly installed solar panels on a corrugated roof in Nyagatare" },
 ];
 
