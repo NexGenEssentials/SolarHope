@@ -16,6 +16,7 @@ const techResting = { src: "/images/gallery/roof-technician-resting.jpg" };
 const teamBattery = { src: "/images/gallery/team-fitting-battery.jpg" };
 const siteBuilding = { src: "/images/gallery/site-building-sky.jpg" };
 const roofDusk = { src: "/images/gallery/roof-covered-dusk.jpg" };
+const teamInstallingRoom = { src: "/images/gallery/team-installing-power-room.jpg" };
 const teamPowerRoom = { src: "/images/gallery/team-power-room.jpg" };
 
 // SolarHope's own installation photos and silent clips in one sliding row.
@@ -39,6 +40,7 @@ const items: Item[] = [
   },
   { kind: "image", src: withFinishedInstall.src, alt: "SolarHope technician beside a finished inverter and battery installation" },
   { kind: "image", src: crewWide.src, alt: "SolarHope crew laying out solar panels on a roof in Nyagatare" },
+  { kind: "image", src: teamInstallingRoom.src, alt: "Two SolarHope technicians installing an inverter and batteries in a power room" },
   { kind: "image", src: urbanRoof.src, alt: "Solar panels installed on a steep city rooftop" },
   { kind: "image", src: wiringInverter.src, alt: "SolarHope technician wiring a hybrid inverter above its battery" },
   {
